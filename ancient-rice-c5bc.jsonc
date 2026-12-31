@@ -1,0 +1,7 @@
+{
+  "name": "ancient-rice-c5bc",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "."   // folder that contains index.html — use "./public" or "./dist" if it's in a subfolder
+  }
+}
